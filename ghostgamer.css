@@ -1,0 +1,296 @@
+Body{
+    background-color:white;
+    margin: 0;
+}
+
+.navbar{
+    background-color:aqua;
+    border: 2px;
+    padding: 50px;
+    font-weight: bolder;
+    font-style: normal;
+}
+  
+.custom-navbar{
+    background-image: url("game\ pads.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 120px;
+}
+
+.container{
+    color:white;
+    padding: 5px;
+    display: block;
+    
+}
+
+
+.container a{
+    color: aqua;
+}
+
+.container button{
+    background-color: black;
+    color: white;
+    cursor: pointer;
+    padding: 5px;
+    font-size: 10px;
+}
+
+.container h1,h2{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: xx-large;
+    font-weight: 900;
+    text-align: left;
+    padding: 5px;
+    color: black;
+}
+
+.container p{
+    font-style:normal;
+    font-size: medium;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: left;
+    line-height: 0.5;  
+    color: green;
+}
+.container img{
+    width: 30%;
+    height: 200px;
+    padding-left: 0;
+
+}
+
+.floating-img{
+    width: 200px;
+    animation: float 3s ease-in-out infinite;
+}
+@keyframes float{
+    0% {
+        transform: translateY(0);
+    }
+    50% { 
+        transform: translateY(-20px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+
+.zoom-img{
+    animation: zoom 2s ease-in-out;
+}
+@keyframes zoom {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.5);
+    }
+}
+
+.fade-img{
+    opacity: 0;
+    animation: fadeIn 4s forwards;
+}
+@keyframes fadeIn{
+    from { 
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.rotating-img{
+    animation: rotate 3s linear infinite;
+}
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.container h3, h4, h5{
+    color:black;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 500;
+    text-align: left;
+    min-height: 1;
+    font-size: large;
+}    
+
+.container form{
+    background-color: white;
+    color: black;
+    padding: 10px;
+    min-height: 1;
+}
+
+.container input{
+    background-color: white;
+}
+
+
+.card-body{
+    padding: 20px;
+    line-height: 1;
+}
+
+.container-card p{
+     color:white;
+     line-height: 1;
+}
+   
+.card{
+    background-color: rgb(10, 81, 78);
+    font-size: large;
+    font-style: oblique;
+    font-family:'Times New Roman', Times, serif;
+    line-height: 1;
+    padding: 20px;
+    width: 100%;
+    border-radius: 20px;
+    text-align: center;
+}
+.card p{
+    color:white;
+    text-align: center;
+}
+
+.card h2,h3{
+    text-align: center;
+}
+
+.card h3{
+    text-align: center;
+}
+
+
+.bi{
+    font-size: 15px;
+    color: blue;
+    text-align: left;
+
+}
+
+
+body{
+    background-color:white#000;
+    margin: 0;
+}
+
+.hero{
+    padding: 100px;
+    color: aquamarine;
+    background: white;
+}
+
+
+
+.navbar{
+    background-color:aqua;
+    border: 2px;
+    padding: 50px;
+    font-weight: bolder;
+    font-style: normal;
+}
+
+img{
+    padding: 20px;
+    width: 40%;
+    height: 250px;
+    margin-left: 0px;
+    
+}
+
+footer{
+    background:black;
+    color:white;
+    padding: 5px;
+    font: 1em sans-serif
+} 
+
+    
+.info-page{
+    background-color:white;
+
+}
+
+.info-page .right-img{
+    float: right;
+    width: 50%;
+    height: 400px;
+    margin-top: -500px;
+
+}
+.info-page h1{
+    text-align: center;
+    color: rgb(4, 40, 4);
+    text-transform: uppercase;
+}
+
+.info-page h2,h3,h4{
+    text-align: left;
+    color: rgb(32, 210, 210);
+    font-style: normal;
+}
+
+.info-page.navbar{
+    background-color:rgb(248, 214, 214);
+    border: 2px;
+    padding: 50px;
+    font-weight: bolder;
+    font-style: normal;
+}
+  
+.info-page .custom-navbar{
+    background-image: url("pads.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 120p;
+    color: beige;
+    
+}
+
+.info-page .card{
+    width: 100%;
+    border-radius: 20px;
+    padding: 20px; 
+    min-height: 2;  
+    background-color:black;
+    height: auto;
+    display: flex;
+    align-items: center;
+}
+.info-page .card-body{
+    color: white;
+    min-height: 0.5;
+    font-style: normal;
+
+}
+
+.info-page.card-image{
+    width: 70%;
+    height: 300px;
+
+}
+
+.info-page .card p{
+    font-style: normal;
+    text-align: center;
+}
+
+.info-page.card h2,h3{
+     text-align: center;
+     color:rgb(32, 210, 210);
+     font-style: normal;
+
+}
+
